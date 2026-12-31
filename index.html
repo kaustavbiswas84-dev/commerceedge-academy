@@ -29,7 +29,72 @@
 
 <section id="fees" class="soft"><div class="wrap"><div class="kicker">Transparent pricing</div><h2>Course fees</h2><p class="lead">Monthly fees for regular batches. 2027 crash-course fees are one-time payments for the complete course.</p><div class="grid"><article class="card"><h3>School programmes</h3><ul class="clean"><li>Class XI Accountancy — <b>₹1,499/month</b></li><li>Class XII Accountancy — <b>₹1,999/month</b></li></ul></article><article class="card"><h3>Undergraduate programmes</h3><ul class="clean"><li>B.Com — <b>₹1,999/month</b></li><li>BBA — <b>₹1,999/month</b></li></ul></article><article class="card"><h3>Postgraduate programmes</h3><ul class="clean"><li>M.Com — <b>₹2,499/month</b></li><li>MBA — <b>₹2,999/month</b></li></ul></article><article class="card"><h3>2027 board crash courses</h3><ul class="clean"><li>Class XI Accountancy — <b>₹2,499 one-time</b></li><li>Class XII Accountancy — <b>₹2,999 one-time</b></li></ul><p class="note">Crash-course batches for CBSE, ISC and WBCHSE, with syllabus-specific revision and mock tests.</p></article></div></div></section>
 <section id="timetable"><div class="wrap"><div class="kicker">Weekly schedule</div><h2>Evening class timetable</h2><p class="lead">Three sessions per week for each group. Timings are in Indian Standard Time (IST).</p><div class="table-wrap"><table><thead><tr><th>Day</th><th>6:00–7:00 PM</th><th>7:15–8:15 PM</th></tr></thead><tbody><tr><td>Monday</td><td>Class XI</td><td>Class XII</td></tr><tr><td>Tuesday</td><td>B.Com / BBA</td><td>M.Com / MBA</td></tr><tr><td>Wednesday</td><td>Class XI</td><td>Class XII</td></tr><tr><td>Thursday</td><td>B.Com / BBA</td><td>M.Com / MBA</td></tr><tr><td>Friday</td><td>Class XI</td><td>Class XII</td></tr><tr><td>Saturday</td><td>B.Com / BBA</td><td>M.Com / MBA</td></tr><tr><td>Sunday</td><td colspan="2">No regular classes</td></tr></tbody></table></div><p class="note">Crash-course revision and mock-test sessions may be scheduled separately and communicated to enrolled students.</p></div></section>
-<section class="soft" id="admissions"><div class="wrap two"><div><div class="kicker">Admissions enquiry</div><h2>Start a conversation</h2><p class="lead">Share a few details and prepare an enquiry message to send through WhatsApp. A member of the academy can then follow up with course information.</p><p><b>Teaching mode:</b> Online<br><b>Languages:</b> English and Bengali<br><b>Programmes:</b> Class XI & XII, B.Com, M.Com, BBA, MBA and 2027 crash courses<br><b>WhatsApp:</b> <a href="https://wa.me/917980417068" target="_blank" rel="noopener">+91 79804 17068</a></p><p class="note">The enquiry form opens WhatsApp's share flow; it does not store submissions on a server. Guardian OTP verification and automated admission processing require a secure backend and are not enabled in this preview.</p></div><div class="contactbox"><h3>Admission enquiry form</h3><form id="enquiry"><label for="student">Student name</label><input id="student" required placeholder="Enter student name"><label for="grade">Class</label><select id="grade" required><option value="">Select class</option><option>Class XI</option><option>Class XII</option><option>B.Com</option><option>M.Com</option><option>BBA</option><option>MBA</option><option>2027 Crash Course</option></select><label for="board">Board</label><select id="board" required><option value="">Select board</option><option>CBSE</option><option>ISC</option><option>WBCHSE</option><option>Other</option></select><label for="guardian">Guardian name (optional)</label><input id="guardian" placeholder="Enter guardian name"><label for="phone">Contact number</label><input id="phone" type="tel" required placeholder="Enter contact number"><label for="question">Message (optional)</label><textarea id="question" placeholder="Any question about classes or fees?"></textarea><button class="btn" style="margin-top:16px" type="submit">Prepare WhatsApp enquiry</button></form><p id="formnote" class="note" aria-live="polite"></p></div></div></section>
+<section class="soft" id="admissions">
+  <div class="wrap">
+    <span class="kicker">ADMISSIONS 2027</span>
+    <h2>Start Your Commerce Journey</h2>
+    <p class="lead">Complete the form below to apply to CommerceEdge Academy. Our team will contact you with the next steps.</p>
+
+    <div class="contactbox">
+      <form id="admissionForm">
+        <div class="two">
+          <div>
+            <label for="studentName">Student Full Name *</label>
+            <input id="studentName" type="text" required>
+
+            <label for="classLevel">Class / Level *</label>
+            <select id="classLevel" required>
+              <option value="">Select your class</option>
+              <option>Class XI</option>
+              <option>Class XII</option>
+              <option>B.Com</option>
+              <option>BBA</option>
+              <option>M.Com</option>
+              <option>MBA</option>
+              <option>Other</option>
+            </select>
+
+            <label for="board">Board / University *</label>
+            <input id="board" type="text" required>
+          </div>
+
+          <div>
+            <label for="guardianName">Parent / Guardian Full Name *</label>
+            <input id="guardianName" type="text" required>
+
+            <label for="guardianPhone">Guardian WhatsApp Number *</label>
+            <input id="guardianPhone" type="tel" required>
+
+            <label for="programme">Programme Interested In *</label>
+            <select id="programme" required>
+              <option value="">Select a programme</option>
+              <option>Regular Online Coaching</option>
+              <option>Board Exam Crash Course</option>
+              <option>Undergraduate Commerce Coaching</option>
+              <option>Postgraduate Commerce Coaching</option>
+              <option>Academic Mentoring</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="message">Additional Information (Optional)</label>
+        <textarea id="message" placeholder="Tell us about your learning requirements"></textarea>
+
+        <label>
+          <input id="guardianConsent" type="checkbox" required style="width:auto">
+          I confirm that I am the parent/guardian or have their permission to submit this enquiry.
+        </label>
+
+        <p class="note">Your information will be used only to respond to this admission enquiry.</p>
+
+        <button class="btn" type="submit">Submit Admission Application</button>
+        <button class="btn gold" type="button" id="whatsappEnquiry">WhatsApp Enquiry</button>
+
+        <p class="note" id="formnote" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
 </main><footer><div class="wrap foot"><div><b>CommerceEdge Academy</b><br>Learn. Understand. Grow.</div><div>© 2027 CommerceEdge Academy · Online Commerce Coaching</div></div></footer>
 <script>document.getElementById('enquiry').addEventListener('submit',function(e){e.preventDefault();const v=id=>document.getElementById(id).value.trim();const msg='CommerceEdge Academy admission enquiry%0AStudent: '+encodeURIComponent(v('student'))+'%0AClass: '+encodeURIComponent(v('grade'))+'%0ABoard: '+encodeURIComponent(v('board'))+'%0AGuardian: '+encodeURIComponent(v('guardian')||'Not provided')+'%0AContact: '+encodeURIComponent(v('phone'))+'%0AMessage: '+encodeURIComponent(v('question')||'Please share course details.');document.getElementById('formnote').textContent='Opening the CommerceEdge Academy WhatsApp chat.';window.open('https://wa.me/917980417068?text='+msg,'_blank','noopener');});</script>
 </body></html>
